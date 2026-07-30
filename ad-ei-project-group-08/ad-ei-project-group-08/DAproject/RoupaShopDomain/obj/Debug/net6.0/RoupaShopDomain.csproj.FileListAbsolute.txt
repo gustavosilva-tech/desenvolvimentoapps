@@ -1,0 +1,33 @@
+C:\Users\gusta\source\repos\ad-ei-project-group-08\HomeWpfApp1\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.csproj.AssemblyReference.cache
+C:\Users\gusta\source\repos\ad-ei-project-group-08\HomeWpfApp1\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gusta\source\repos\ad-ei-project-group-08\HomeWpfApp1\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.AssemblyInfoInputs.cache
+C:\Users\gusta\source\repos\ad-ei-project-group-08\HomeWpfApp1\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.AssemblyInfo.cs
+C:\Users\gusta\source\repos\ad-ei-project-group-08\HomeWpfApp1\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.csproj.CoreCompileInputs.cache
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.csproj.AssemblyReference.cache
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.AssemblyInfoInputs.cache
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.AssemblyInfo.cs
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.csproj.CoreCompileInputs.cache
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\bin\Debug\net6.0\RoupaShopDomain.deps.json
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\bin\Debug\net6.0\RoupaShopDomain.runtimeconfig.json
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\bin\Debug\net6.0\RoupaShopDomain.dll
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\bin\Debug\net6.0\RoupaShopDomain.pdb
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.dll
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\refint\RoupaShopDomain.dll
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.pdb
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.genruntimeconfig.cache
+C:\Users\berna\Desktop\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\ref\RoupaShopDomain.dll
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\bin\Debug\net6.0\RoupaShopDomain.deps.json
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\bin\Debug\net6.0\RoupaShopDomain.runtimeconfig.json
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\bin\Debug\net6.0\RoupaShopDomain.dll
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\bin\Debug\net6.0\RoupaShopDomain.pdb
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.csproj.AssemblyReference.cache
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.AssemblyInfoInputs.cache
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.AssemblyInfo.cs
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.csproj.CoreCompileInputs.cache
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.dll
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\refint\RoupaShopDomain.dll
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.pdb
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\RoupaShopDomain.genruntimeconfig.cache
+C:\Users\gusta\OneDrive - Instituto Politécnico de Bragança\Ambiente de Trabalho\ad-ei-project-group-08\ad-ei-project-group-08\DAproject\RoupaShopDomain\obj\Debug\net6.0\ref\RoupaShopDomain.dll

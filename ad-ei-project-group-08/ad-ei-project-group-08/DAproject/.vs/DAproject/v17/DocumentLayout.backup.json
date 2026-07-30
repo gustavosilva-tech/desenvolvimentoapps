@@ -1,0 +1,513 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28D89B-0635-4AB3-BD90-604FBAE1A748}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\consoleapp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F28D89B-0635-4AB3-BD90-604FBAE1A748}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopinfraestrutura\\roupashopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|solutionrelative:roupashopinfraestrutura\\roupashopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopinfraestrutura\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|solutionrelative:roupashopinfraestrutura\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28D89B-0635-4AB3-BD90-604FBAE1A748}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F28D89B-0635-4AB3-BD90-604FBAE1A748}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopinfraestrutura\\repositories\\categoriarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|solutionrelative:roupashopinfraestrutura\\repositories\\categoriarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopinfraestrutura\\repositories\\carrinhorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|solutionrelative:roupashopinfraestrutura\\repositories\\carrinhorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\seekwork\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\seekwork\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\seekwork\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\seekwork\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\repositorio\\iusuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\repositorio\\iusuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\repositorio\\iprodutorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\repositorio\\iprodutorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\repositorio\\ifornecedorrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\repositorio\\ifornecedorrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\repositorio\\ifavoritosrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\repositorio\\ifavoritosrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\repositorio\\icategoriarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\repositorio\\icategoriarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\repositorio\\icarrinhorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\repositorio\\icarrinhorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\models\\carrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\models\\carrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\models\\favoritos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\models\\favoritos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\models\\fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\models\\fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopinfraestrutura\\repositories\\favoritosrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|solutionrelative:roupashopinfraestrutura\\repositories\\favoritosrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopinfraestrutura\\repositories\\fornecedorrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|solutionrelative:roupashopinfraestrutura\\repositories\\fornecedorrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopinfraestrutura\\repositories\\produtorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|solutionrelative:roupashopinfraestrutura\\repositories\\produtorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopinfraestrutura\\repositories\\repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|solutionrelative:roupashopinfraestrutura\\repositories\\repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopinfraestrutura\\repositories\\usuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|solutionrelative:roupashopinfraestrutura\\repositories\\usuariorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopinfraestrutura\\roupashopinfraestrutura.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F07F79F7-39B4-4BBB-B55B-B2C7DFB7E641}|RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj|solutionrelative:roupashopinfraestrutura\\roupashopinfraestrutura.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\roupashopdomain\\roupashopdomain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6CEEA5C6-1F2D-48B3-AAFC-8ABF6F99E666}|RoupaShopDomain\\RoupaShopDomain.csproj|solutionrelative:roupashopdomain\\roupashopdomain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F28D89B-0635-4AB3-BD90-604FBAE1A748}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\berna\\desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\daproject\\consoleapp\\consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5F28D89B-0635-4AB3-BD90-604FBAE1A748}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IprodutoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\IprodutoRepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Repositorio\\IprodutoRepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\IprodutoRepositorio.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Repositorio\\IprodutoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:48:02.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IUsuariorepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\IUsuariorepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Repositorio\\IUsuariorepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\IUsuariorepositorio.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Repositorio\\IUsuariorepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:48:33.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\SeekWork\\Entity.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\SeekWork\\Entity.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\SeekWork\\Entity.cs",
+              "RelativeToolTip": "RoupaShopDomain\\SeekWork\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:52:11.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\SeekWork\\IRepository.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\SeekWork\\IRepository.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\SeekWork\\IRepository.cs",
+              "RelativeToolTip": "RoupaShopDomain\\SeekWork\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:55:31.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUnitofWork.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\IUnitofWork.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\IUnitofWork.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\IUnitofWork.cs",
+              "RelativeToolTip": "RoupaShopDomain\\IUnitofWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:52:39.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CarrinhoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\CarrinhoRepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopInfraestrutura\\repositories\\CarrinhoRepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\CarrinhoRepositorio.cs",
+              "RelativeToolTip": "RoupaShopInfraestrutura\\repositories\\CarrinhoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:00:42.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoriaRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\CategoriaRepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopInfraestrutura\\repositories\\CategoriaRepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\CategoriaRepositorio.cs",
+              "RelativeToolTip": "RoupaShopInfraestrutura\\repositories\\CategoriaRepositorio.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:00:55.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitofWork.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\UnitofWork.cs",
+              "RelativeDocumentMoniker": "RoupaShopInfraestrutura\\UnitofWork.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\UnitofWork.cs",
+              "RelativeToolTip": "RoupaShopInfraestrutura\\UnitofWork.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:31:27.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Ifavoritosrepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\Ifavoritosrepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Repositorio\\Ifavoritosrepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\Ifavoritosrepositorio.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Repositorio\\Ifavoritosrepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:46:51.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\ConsoleApp\\Menu.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Menu.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\ConsoleApp\\Menu.cs",
+              "RelativeToolTip": "ConsoleApp\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:44:43.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Produto.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Models\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:39:38.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Usuario.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:40:18.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoupaShopDBcontext.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\RoupaShopDBcontext.cs",
+              "RelativeDocumentMoniker": "RoupaShopInfraestrutura\\RoupaShopDBcontext.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\RoupaShopDBcontext.cs",
+              "RelativeToolTip": "RoupaShopInfraestrutura\\RoupaShopDBcontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:31:01.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IFornecedorRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\IFornecedorRepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Repositorio\\IFornecedorRepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\IFornecedorRepositorio.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Repositorio\\IFornecedorRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:50:59.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\ConsoleApp\\Program.cs",
+              "RelativeToolTip": "ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T17:05:32.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IcategoriaRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\IcategoriaRepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Repositorio\\IcategoriaRepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\IcategoriaRepositorio.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Repositorio\\IcategoriaRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:46:21.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IcarrinhoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\IcarrinhoRepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Repositorio\\IcarrinhoRepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Repositorio\\IcarrinhoRepositorio.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Repositorio\\IcarrinhoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:36:52.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Carrinho.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Carrinho.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Models\\Carrinho.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Carrinho.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Models\\Carrinho.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:35:50.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Favoritos.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Favoritos.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Models\\Favoritos.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Favoritos.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Models\\Favoritos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:39:23.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Categoria.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:38:58.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Fornecedor.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Fornecedor.cs",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\Models\\Fornecedor.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\Models\\Fornecedor.cs",
+              "RelativeToolTip": "RoupaShopDomain\\Models\\Fornecedor.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwDAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:42:08.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FavoritosRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\FavoritosRepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopInfraestrutura\\repositories\\FavoritosRepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\FavoritosRepositorio.cs",
+              "RelativeToolTip": "RoupaShopInfraestrutura\\repositories\\FavoritosRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:01:08.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FornecedorRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\FornecedorRepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopInfraestrutura\\repositories\\FornecedorRepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\FornecedorRepositorio.cs",
+              "RelativeToolTip": "RoupaShopInfraestrutura\\repositories\\FornecedorRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:01:21.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProdutoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\ProdutoRepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopInfraestrutura\\repositories\\ProdutoRepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\ProdutoRepositorio.cs",
+              "RelativeToolTip": "RoupaShopInfraestrutura\\repositories\\ProdutoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:01:34.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Repositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\Repositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopInfraestrutura\\repositories\\Repositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\Repositorio.cs",
+              "RelativeToolTip": "RoupaShopInfraestrutura\\repositories\\Repositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:01:42.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UsuarioRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\UsuarioRepositorio.cs",
+              "RelativeDocumentMoniker": "RoupaShopInfraestrutura\\repositories\\UsuarioRepositorio.cs",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\repositories\\UsuarioRepositorio.cs",
+              "RelativeToolTip": "RoupaShopInfraestrutura\\repositories\\UsuarioRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:01:53.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RoupaShopInfraestrutura.csproj",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj",
+              "RelativeDocumentMoniker": "RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj",
+              "RelativeToolTip": "RoupaShopInfraestrutura\\RoupaShopInfraestrutura.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-29T15:59:41.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "RoupaShopDomain",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\RoupaShopDomain.csproj",
+              "RelativeDocumentMoniker": "RoupaShopDomain\\RoupaShopDomain.csproj",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\RoupaShopDomain\\RoupaShopDomain.csproj",
+              "RelativeToolTip": "RoupaShopDomain\\RoupaShopDomain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-29T16:54:12.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ConsoleApp",
+              "DocumentMoniker": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\ConsoleApp\\ConsoleApp.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp\\ConsoleApp.csproj",
+              "ToolTip": "C:\\Users\\berna\\Desktop\\ad-ei-project-group-08\\ad-ei-project-group-08\\DAproject\\ConsoleApp\\ConsoleApp.csproj",
+              "RelativeToolTip": "ConsoleApp\\ConsoleApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-29T16:54:10.888Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
